@@ -13,19 +13,19 @@
   },
   "dependencies": {
     "@prompteer/shared-types": "workspace:*",
-    "lucide-react": "^0.513.0",
-    "next": "^15.3.3",
-    "next-intl": "^4.1.0",
+    "lucide-react": "^1.17.0",
+    "next": "^16.2.7",
+    "next-intl": "^4.13.0",
     "openapi-fetch": "0.17.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "zod": "^3.25.56"
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@prompteer/eslint-config": "workspace:*",
     "@prompteer/tsconfig": "workspace:*",
     "@types/node": "^22.15.30",
-    "@types/react": "^19.1.6",
+    "@types/react": "^19.2.16",
     "@types/react-dom": "^19.1.6",
     "eslint": "^9.28.0",
     "typescript": "^5.8.3",
