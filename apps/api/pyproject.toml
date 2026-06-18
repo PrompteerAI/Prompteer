@@ -7,19 +7,19 @@ license = { text = "MIT" }
 requires-python = ">=3.12"
 dependencies = [
   "alembic>=1.16.1",
-  "asgi-correlation-id>=4.3.4",
+  "asgi-correlation-id>=5.0.1",
   "celery>=5.5.3",
-  "fastapi[standard]>=0.115.12",
+  "fastapi[standard]>=0.137.1",
   "gunicorn>=26.0.0",
   "httpx>=0.28.1",
-  "psycopg[binary]>=3.2.9",
+  "psycopg[binary]>=3.3.4",
   "pydantic-settings>=2.9.1",
-  "pyjwt[crypto]>=2.10.1",
-  "redis>=6.2.0",
-  "sentry-sdk[fastapi]>=2.60.0",
-  "slowapi>=0.1.9",
+  "pyjwt[crypto]>=2.13.0",
+  "redis>=8.0.0",
+  "sentry-sdk[fastapi]>=2.63.0",
+  "slowapi>=0.1.10",
   "sqlmodel>=0.0.24",
-  "structlog>=25.4.0",
+  "structlog>=26.1.0",
   "uvicorn-worker>=0.4.0",
 ]
 
@@ -28,11 +28,11 @@ dev = [
   "freezegun>=1.5.1",
   "mypy>=1.16.0",
   "pre-commit>=4.2.0",
-  "pytest>=8.4.0",
-  "pytest-asyncio>=1.0.0",
+  "pytest>=9.1.0",
+  "pytest-asyncio>=1.4.0",
   "pytest-cov>=6.1.1",
   "respx>=0.22.0",
-  "ruff>=0.11.12",
+  "ruff>=0.15.17",
 ]
 
 [tool.ruff]
